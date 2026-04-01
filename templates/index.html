@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Ad Library</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+    body { font-family: 'Inter', sans-serif; background: #0f0f0f; }
+
+    /* Hide scrollbar on pill row */
+    .pill-row::-webkit-scrollbar { display: none; }
+    .pill-row { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Video card hover */
+    .video-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .video-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+
+    /* Pill styles */
+    .pill { transition: all 0.15s ease; }
+    .pill:hover { background: #333; }
+    .pill.active { background: #7c3aed; color: #fff; border-color: #7c3aed; }
+
+    /* Modal */
+    .modal-backdrop { background: rgba(0,0,0,0.85); }
+
+    /* Loading skeleton */
+    @keyframes shimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .skeleton {
+      background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.5s infinite;
+    }
+  </style>
+</head>
+<body class="text-white min-h-screen">
+
+  <!-- Header -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-4">
+    <a href="/" class="inline-flex items-center text-gray-400 hover:text-white mb-6 text-sm">
+      <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+      Back
+    </a>
+    <h1 class="text-4xl sm:text-5xl font-black tracking-tight uppercase mb-8">
+      Social & UGC Ads
+    </h1>
+
+    <!-- Category Pills -->
+    <div class="pill-row flex gap-2 overflow-x-auto pb-4">
+      {% for cat in categories %}
+      <button
+        class="pill px-4 py-2 rounded-full border border-gray-600 text-sm font-medium whitespace-nowrap
+               {% if loop.first %}active{% else %}text-gray-300{% endif %}"
+        data-category="{{ cat }}"
+        onclick="selectCategory(this, '{{ cat }}')"
+      >
+        {{ cat }}
+      </button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Video Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <div id="video-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+      <!-- Populated by JS -->
+    </div>
+    <div id="empty-state" class="hidden text-center py-20 text-gray-500">
+      <p class="text-lg">No video ads found for this category.</p>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="modal-backdrop fixed inset-0 z-50 hidden flex items-center justify-center p-4" onclick="closeModal(event)">
+    <div class="relative w-full max-w-3xl" onclick="event.stopPropagation()">
+      <button onclick="closeModal()" class="absolute -top-10 right-0 text-white hover:text-gray-300 text-2xl font-bold">&times;</button>
+      <video id="modal-video" controls autoplay class="w-full rounded-xl shadow-2xl bg-black max-h-[80vh]">
+        <source id="modal-source" src="" type="video/mp4" />
+      </video>
+      <div id="modal-info" class="mt-4 text-sm text-gray-300"></div>
+    </div>
+  </div>
+
+  <script>
+    const grid = document.getElementById('video-grid');
+    const emptyState = document.getElementById('empty-state');
+    let currentCategory = 'All';
+
+    // ── Fetch & render ──────────────────────────────────────────────────
+    async function loadVideos(category) {
+      grid.innerHTML = skeletonHTML(10);
+      emptyState.classList.add('hidden');
+
+      try {
+        const res = await fetch(`/api/videos?category=${encodeURIComponent(category)}`);
+        const data = await res.json();
+
+        if (!data.records || data.records.length === 0) {
+          grid.innerHTML = '';
+          emptyState.classList.remove('hidden');
+          return;
+        }
+
+        grid.innerHTML = data.records.map(cardHTML).join('');
+      } catch (err) {
+        grid.innerHTML = `<p class="col-span-full text-red-400 text-center py-10">Error loading videos.</p>`;
+        console.error(err);
+      }
+    }
+
+    // ── Card template ───────────────────────────────────────────────────
+    function cardHTML(rec) {
+      const thumb = (rec.videos && rec.videos[0] && rec.videos[0].thumbnail) || '';
+      const hdUrl = (rec.videos && rec.videos[0] && rec.videos[0].hd_url) || '';
+      const sdUrl = (rec.videos && rec.videos[0] && rec.videos[0].sd_url) || '';
+      const videoUrl = hdUrl || sdUrl;
+      const pageName = rec.page_name || 'Unknown';
+      const body = (rec.body_text || '').substring(0, 80);
+      const active = rec.is_active;
+      const videoCount = rec.video_count || 0;
+
+      return `
+        <div class="video-card bg-[#1a1a1a] rounded-xl overflow-hidden cursor-pointer group"
+             onclick="openModal('${escapeAttr(videoUrl)}', '${escapeAttr(pageName)}', '${escapeAttr(body)}')">
+          <div class="relative aspect-[9/16] bg-black">
+            ${thumb
+              ? `<img src="${thumb}" alt="${escapeAttr(pageName)}" class="w-full h-full object-cover" loading="lazy" />`
+              : `<div class="w-full h-full flex items-center justify-center text-gray-600"><svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>`
+            }
+            <!-- Play overlay -->
+            <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <div class="w-14 h-14 rounded-full bg-white/20 backdrop-blur flex items-center justify-center">
+                <svg class="w-7 h-7 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+            <!-- Video count badge -->
+            ${videoCount > 0 ? `
+            <div class="absolute top-2 left-2 bg-black/60 backdrop-blur-sm text-xs text-white px-2 py-1 rounded-full flex items-center gap-1">
+              <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              ${videoCount}
+            </div>` : ''}
+            <!-- Active badge -->
+            <div class="absolute top-2 right-2">
+              <span class="inline-block w-2.5 h-2.5 rounded-full ${active ? 'bg-green-400' : 'bg-red-400'}"></span>
+            </div>
+          </div>
+          <div class="p-3">
+            <p class="text-white text-sm font-semibold truncate">${escapeHTML(pageName)}</p>
+            <p class="text-gray-400 text-xs mt-1 line-clamp-2" style="-webkit-line-clamp:2; display:-webkit-box; -webkit-box-orient:vertical; overflow:hidden;">
+              ${escapeHTML(body)}
+            </p>
+          </div>
+        </div>
+      `;
+    }
+
+    // ── Skeleton loader ─────────────────────────────────────────────────
+    function skeletonHTML(count) {
+      let html = '';
+      for (let i = 0; i < count; i++) {
+        html += `
+          <div class="rounded-xl overflow-hidden">
+            <div class="skeleton aspect-[9/16] rounded-xl"></div>
+            <div class="p-3">
+              <div class="skeleton h-4 w-3/4 rounded mb-2"></div>
+              <div class="skeleton h-3 w-full rounded"></div>
+            </div>
+          </div>
+        `;
+      }
+      return html;
+    }
+
+    // ── Category selection ──────────────────────────────────────────────
+    function selectCategory(btn, category) {
+      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = category;
+      loadVideos(category);
+    }
+
+    // ── Modal ───────────────────────────────────────────────────────────
+    function openModal(videoUrl, pageName, body) {
+      if (!videoUrl) return;
+      const modal = document.getElementById('video-modal');
+      const video = document.getElementById('modal-video');
+      const source = document.getElementById('modal-source');
+      const info = document.getElementById('modal-info');
+
+      source.src = videoUrl;
+      video.load();
+      info.innerHTML = `<strong>${escapeHTML(pageName)}</strong><br/><span class="text-gray-400">${escapeHTML(body)}</span>`;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(e) {
+      const modal = document.getElementById('video-modal');
+      const video = document.getElementById('modal-video');
+      video.pause();
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // ── Helpers ──────────────────────────────────────────────────────────
+    function escapeHTML(str) {
+      const div = document.createElement('div');
+      div.textContent = str || '';
+      return div.innerHTML;
+    }
+
+    function escapeAttr(str) {
+      return (str || '').replace(/'/g, "\\'").replace(/"/g, '&quot;').replace(/\n/g, ' ');
+    }
+
+    // ── Keyboard: Escape closes modal ───────────────────────────────────
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // ── Initial load ────────────────────────────────────────────────────
+    loadVideos('All');
+  </script>
+</body>
+</html>

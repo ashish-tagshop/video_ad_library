@@ -1,0 +1,106 @@
+[
+  {
+    "ad_archive_id": "938018652171172",
+    "page_id": "640857199120054",
+    "ad_details_token": "eyJhZF9hcmNoaXZlX2lkIjoiOTM4MDE4NjUyMTcxMTcyIiwicGFnZV9pZCI6IjY0MDg1NzE5OTEyMDA1NCIsImNvdW50cnkiOiJVUyIsImlzX3BvbGl0aWNhbCI6ImZhbHNlIn0",
+    "page_name": "SaaS RS",
+    "page_profile_url": "https://www.facebook.com/61577677223623/",
+    "page_categories": [
+      "Software"
+    ],
+    "page_likes": 1,
+    "body_text": "If your Rails based SaaS backend is showing signs of age, then nothing will get you organized better, or motivated faster, than a new state-of-the-art Rust-based gRPC service mesh.\n\nUsing your existing schema, I will scaffold your new back-end and CLI in just one week, complete with storage, authentication, and packaging. And if you\u2019re not happy with the results, I\u2019ll refund your money.\n\nI put my 25 years of SaaS development experience into the SaaS RS code generator CLI. It\u2019s inspired by the Ruby on Rails CLI, and uses the MVVM design pattern required by gRPC.\n\nThe backend it produces for you leverages Rails concepts, and you\u2019ll love how it keeps your proto files organized by view models, resources, and services.\n\nI\u2019ll define the models for your existing tables, help you choose from any of a dozen identity providers, and pre-built features like File Transfer or an embedded Open Service Broker that can sync your services and plans to Stripe.\n\nYou\u2019ll also receive the full source code for Deb Stash, a real world production SaaS that serves as the reference implementation for the SaaS RS framework, and fully demonstrates Stripe based subscription billing, and single-page application front-end integration.\n\nI\u2019ve developed SaaS back-ends for over 25 years, for prominent companies like Cisco, Nokia, and IBM. That\u2019s how I learned what it takes to build a SaaS that is easy to maintain while performing at scale. And that\u2019s why I now build a SaaS foundation in gRPC, before layering on the front-end via things like GraphQL or REST.\n\nSo if you\u2019ve been thinking about overhauling your Rails based SaaS, and want to learn more about gRPC and Rust, then I have a lot more to share with you that I can\u2019t fit in this short video. Just click the button around this video where you can watch a full video that goes into all the details.",
+    "title": "Is your Rails based SaaS showing signs of age?",
+    "cta_text": "Learn more",
+    "link_url": "https://saas-rs.com/work-with-me",
+    "display_format": "VIDEO",
+    "is_active": true,
+    "start_date": "2026-03-30T07:00:00Z",
+    "end_date": "2026-03-31T07:00:00Z",
+    "publisher_platform": [
+      "FACEBOOK",
+      "INSTAGRAM",
+      "AUDIENCE_NETWORK",
+      "MESSENGER",
+      "THREADS"
+    ],
+    "total_active_time": 28089,
+    "video_count": 1,
+    "videos": [
+      {
+        "source": "top_level",
+        "hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMqHDLqHKlTX4Ags6Xsf3HmNceOmRpkeeQals8k34b7M2QeTPIE6KHik7C6gkaEksCsBU61UuMkXcNiGx1elwrCGoJwgHl_wcT3u6nhc8P0YA.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=Xs-PtWHrriEQ7kNvwELfdRP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDU0MjU1NDQ2NjU5NTIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6OTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bc8a59b1190a120&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CNjRERjFGMDREQUZBMjJGRTVERDBBMzIyMUQ4NDJBMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdGNEUzODlCMDE2NjNCREEzQzM3QzFDQ0MxNDlBNkEwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACbA7cilxI7_BBUCKAJDMywXQFf1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_AfzKmeC35cNd422Z8qelG2TO_LNUk7g0YLki68E9oRPxiA&oe=69D13F56",
+        "sd_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO_S-rTcrfarbN7OMhrxiX4eH5njRLrb_S8Y8SnUM6_MQCeOE2c84MfvYhh3Weze15MB-dw1mbhx7DqeJUv08i6XGVF07pKFfND5PkMhg.mp4?_nc_cat=105&_nc_sid=8bf8fe&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=SvvgmdbIP_oQ7kNvwHImv0H&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQwNTQyNTU0NDY2NTk1MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_AfziYJqChl8reMxWCxBTTkPDXUbfNyRZ5B_pa3Pt8MwGIQ&oe=69D139D9",
+        "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/659218758_2044100602806082_2518017647432731281_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=umwqUPoxD5AQ7kNvwHChS6l&_nc_oc=AdrHDZiHMRgXKvgbf1VPrv8FwcXXw_kevj5jznlRwAclf74Gd8Zklu_vhnTYCjdHM7o&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&oh=00_AfzrhuDvhW1EHh5OATzHQ-QvZWbdZnpCzcKFlGBiGh41Cg&oe=69D14812",
+        "has_hd": true
+      }
+    ]
+  },
+  {
+    "ad_archive_id": "1280714870900614",
+    "page_id": "929678103572480",
+    "ad_details_token": "eyJhZF9hcmNoaXZlX2lkIjoiMTI4MDcxNDg3MDkwMDYxNCIsInBhZ2VfaWQiOiI5Mjk2NzgxMDM1NzI0ODAiLCJjb3VudHJ5IjoiVVMiLCJpc19wb2xpdGljYWwiOiJmYWxzZSJ9",
+    "page_name": "Isaac Joshua",
+    "page_profile_url": "https://www.facebook.com/61585045676499/",
+    "page_categories": [
+      "Business"
+    ],
+    "page_likes": 1,
+    "body_text": "\u201cPay with digital currency\u201d used to be a nice slide in a deck, not something people actually used.\n\nNot because people didn\u2019t want it.\nBecause the plumbing wasn\u2019t ready.\n\nThe tech wasn\u2019t there.\nThe UX wasn\u2019t there.\nAnd nobody\u2019s doing a 12 step flow to pay for a $20 subscription.\n\nWhat changed wasn\u2019t the narrative.\nIt was the infrastructure getting boring enough to actually work.\n\nWhen wallets got simpler and stablecoins became default, creators and SaaS companies selling globally finally had a way to get paid simply, repeatedly, across borders.\n\nHelio built the checkout rails.\nMoonPay acquired them in a reported $175M deal.\nThe demand was always there. The pipes just weren\u2019t ready.\n\nHow many times have you abandoned a checkout because the process was too painful?\n\nFull video on YouTube \u2192 theisaacjoshua\n\n#fintech #payments #stablecoins #web3 #saas",
+    "title": "",
+    "cta_text": "Send message",
+    "link_url": "",
+    "display_format": "VIDEO",
+    "is_active": true,
+    "start_date": "2026-03-28T07:00:00Z",
+    "end_date": "2026-03-31T07:00:00Z",
+    "publisher_platform": [
+      "INSTAGRAM"
+    ],
+    "total_active_time": null,
+    "video_count": 1,
+    "videos": [
+      {
+        "source": "top_level",
+        "hd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPB3fs-NjHeyKyC_Nw7l0bgLEMd9KxaEbc4-p7hc1TwdPTB8J9zqnuwVsAtQ_5iTLzKqG1HyxF2vjam5ptR1KDe2cV8WWK0ffjE-Rwo_A.mp4?_nc_cat=110&_nc_sid=8bf8fe&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=iS_qt6cElDkQ7kNvwEs-SI3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzg1MDI0MzY2MDY4NTkyMywiYXNzZXRfYWdlX2RheXMiOjI3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_AfxgVbDMS0H-AsZN-qaZxX1yAkc_U4HDD3kjl9lBZAS9kw&oe=69D15DAC",
+        "sd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPaXpKZxwIHge0l52hBtsoAmjctu-RvAc-1pASYZFL3ecbE2JGrXHKF3HwNCRx1bNzSCdT_ZRAZJQO1GRnMxl4SWnzQy_xAPKXCfEVNgw.mp4?_nc_cat=100&_nc_sid=8bf8fe&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=QGJzaec7RcwQ7kNvwGvXjHE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl8zNjBwIiwieHB2X2Fzc2V0X2lkIjoxNzg1MDI0MzY2MDY4NTkyMywiYXNzZXRfYWdlX2RheXMiOjI3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_AfxJ1U19VRPQwhbY0WfOJQ-l225-QqSOBMcsGH1m2PXo1A&oe=69D15342",
+        "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/646845117_1454824982745581_5240535538765757855_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-Gf_Ydt_VvAQ7kNvwFaMP8t&_nc_oc=AdpOH3dYedisyNtv1WDBxsKQClT897QW6B6WXx7lmff3h5ioeCsrJfwjlbhH3pUsF00&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&oh=00_Afwpk1XEAh1XLOthYcZroFt2qN36WhMQgNSpeTEU4AWLbA&oe=69D15FBD",
+        "has_hd": true
+      }
+    ]
+  },
+  {
+    "ad_archive_id": "968618272397505",
+    "page_id": "818835724638971",
+    "ad_details_token": "eyJhZF9hcmNoaXZlX2lkIjoiOTY4NjE4MjcyMzk3NTA1IiwicGFnZV9pZCI6IjgxODgzNTcyNDYzODk3MSIsImNvdW50cnkiOiJVUyIsImlzX3BvbGl0aWNhbCI6ImZhbHNlIn0",
+    "page_name": "Logic Builder AI",
+    "page_profile_url": "https://www.facebook.com/61580976901754/",
+    "page_categories": [
+      "Business"
+    ],
+    "page_likes": 84,
+    "body_text": "If you run a marketing agency or lead generation company, this message is specifically for you.\n\nRight now there is a massive shift happening in the market.\n\nYour clients are no longer just asking for ads, funnels, content, or websites.\n\nThey are asking about AI.\n\nThey are asking about automation.\n\nThey are asking how their business can use artificial intelligence to reduce payroll, increase efficiency, and create systems that run without human labor.\n\nAnd here is the uncomfortable truth most agencies are starting to realize:\n\nThe traditional agency model is slowly becoming commoditized.\n\nRunning ads is easier than ever.\nBuilding funnels is easier than ever.\nDesigning websites is easier than ever.\n\nAI tools are making these services cheaper, faster, and more accessible.\n\nWhich means agencies who stay in the \"service provider\" category are starting to compete on price instead of value.\n\nBut something very different is happening on the other side of the market.\n\nCompanies are now actively searching for partners who can help them implement custom AI infrastructure inside their business.\n\nNot tools.\n\nNot templates.\n\nActual systems.\n\nVoice AI agents that answer inbound calls.\nAutomated workflows that replace multiple employees.\nCustom data systems that connect every part of a company together.\n\nThese are not $1,000 services.\n\nThese are $10,000\u2026 $25,000\u2026 even $100,000 infrastructure projects.\n\nAnd the companies that can deliver these types of solutions are quickly becoming the most valuable partners in their clients' businesses.\n\nThe problem is that most agency owners, consultants, and service providers don't have the technical team required to build these systems.\n\nHiring senior AI engineers is extremely expensive.\n\nA qualified machine learning engineer can easily cost $150,000 to $200,000 per year.\n\nThen you still need developers.\nThen you need integration specialists.\nThen you need people who understand automation frameworks, APIs, and infrastructure.\n\nFor most businesses, building a full AI engineering team simply isn't realistic.\n\nWhich creates a massive opportunity.\n\nInstead of building the technical team yourself, you can plug directly into ours.\n\nLogic Builder AI was created to act as the backend engineering department for agencies, consultants, MSPs, SaaS founders, and service providers who want to sell high\u2011value AI systems without having to build the technology themselves.\n\nThink of it like this.\n\nYou focus on what you already do best:\n\nBuilding relationships.\nClosing deals.\nUnderstanding client problems.\nCreating strategy.\n\nAnd behind the scenes, our engineering team handles the entire technical fulfillment under your brand.\n\nCustom AI voice agents.\nAdvanced workflow automation.\nComplex integrations.\nCustom data tools.\nProprietary AI systems.\n\nWe build the infrastructure.\n\nYou own the client.\n\nFrom the outside, your clients see your company delivering advanced AI systems that transform how their business operates.\n\nBehind the scenes, our team is doing the heavy engineering work required to make those systems real.\n\nThis model allows agencies and service businesses to move up the value ladder almost overnight.\n\nInstead of selling small monthly services, you can begin offering high\u2011ticket AI infrastructure projects that generate significantly larger contracts and long\u2011term recurring revenue.\n\nAnd because these systems become embedded into a client's operations, they are far more \"sticky\" than traditional marketing services.\n\nIf ads stop performing for one month, clients cancel.\n\nBut if you automate their operations, integrate their data, and implement AI systems that run their workflows, you become an essential part of their business.\n\nThat relationship becomes incredibly difficult to replace.\n\nWhich means longer retention.\n\nHigher lifetime value.\n\nAnd more stable recurring revenue.\n\nThis is exactly why so many agencies are starting to pivot toward AI infrastructure services.\n\nBut most people get stuck at the same point.\n\nThey know the opportunity exists.\n\nThey know their clients want it.\n\nBut the technical barrier feels overwhelming.\n\nLearning the technology yourself could take months or even years.\n\nHiring the right engineers is expensive and risky.\n\nFreelancers often create more problems than they solve.\n\nMissed deadlines.\nBroken code.\nIncomplete projects.\n\nAnyone who has tried to build technical products through random developers knows exactly how frustrating that process can be.\n\nLogic Builder AI eliminates that entire problem.\n\nInstead of trying to become an AI engineer, you partner with a team whose entire focus is building advanced AI systems.\n\nOur team works behind the scenes as your white\u2011label engineering department.\n\nEvery solution is built under your brand.\n\nEvery project is delivered to your client through your company.\n\nYou maintain the relationship.\nYou maintain the authority.\nYou maintain the margin.\n\nWe simply provide the technical engine that powers it all.\n\nThis creates one of the most powerful business models available right now.\n\nAI infrastructure arbitrage.\n\nYou sell the transformation.\n\nWe build the system.\n\nYou capture the value.\n\nFor agencies already working with clients, this becomes an incredibly natural extension of what you already do.\n\nYour clients are already asking about AI.\n\nInstead of saying \"we don't offer that yet\"\u2026\n\nYou can start saying yes.\n\nYes to voice AI systems.\n\nYes to custom automations.\n\nYes to internal data platforms.\n\nYes to AI powered workflows that save companies thousands of hours every year.\n\nSuddenly your agency is no longer just another service provider.\n\nYou become a technology partner.\n\nAnd technology partners command much larger contracts.\n\nFor entrepreneurs who don't currently run an agency, the opportunity can be just as powerful.\n\nMany people are launching entirely new businesses around AI consulting and automation services.\n\nThe demand is enormous.\n\nBut the biggest bottleneck is always the same.\n\nTechnical capability.\n\nLogic Builder AI removes that barrier.\n\nYou can focus on building the brand, the relationships, and the client pipeline while our engineering team handles the backend systems required to deliver real results.\n\nThe end result is a scalable model that doesn't require you to spend years learning complex development skills.\n\nYou don't need to become a programmer.\n\nYou don't need to hire a massive engineering team.\n\nYou simply plug into a proven infrastructure that allows you to deliver advanced AI solutions immediately.\n\nThis is exactly why so many businesses are exploring white\u2011label partnerships in the AI space right now.\n\nThe market is expanding extremely fast.\n\nEvery industry is searching for ways to integrate artificial intelligence into their operations.\n\nBut very few companies actually know how to build these systems.\n\nThat gap between demand and technical capability is where the opportunity exists.\n\nBusinesses that position themselves as the bridge between those two things can capture enormous value.\n\nAnd the companies who move early will have the greatest advantage.\n\nRight now there are thousands of agencies still focused on selling the same commoditized services.\n\nBut the businesses that pivot toward AI infrastructure are stepping into a much higher tier of value.\n\nInstead of selling hours, they are selling systems.\n\nInstead of selling tasks, they are selling transformation.\n\nAnd transformation is what clients are willing to pay serious money for.\n\nIf you're interested in exploring how this model works and whether it could make sense for your business, the next step is simple.\n\nClick the button below and fill out the short application form.\n\nAfter that you'll be able to watch a short video that walks through the full white\u2011label model, shows examples of the types of systems being built, and explains how agencies and service businesses are integrating AI infrastructure into their existing offerings.\n\nIf it looks like a good fit, you'll have the option to schedule a strategy call with our team to explore what building an AI division inside your company could look like.\n\nThe market for AI infrastructure is growing extremely fast.\n\nThe real question is whether you want to watch that transformation happen from the sidelines\u2026\n\nOr position yourself at the center of it.\n\nIf you're ready to see how agencies are leveraging white\u2011label AI systems to create new revenue streams and deliver dramatically more value to their clients, click the button below and start the process.\n\nWe'll walk you through everything step by step.\n\nIf you want to see how marketing agencies and lead generation companies are using white\u2011label AI infrastructure to unlock new high\u2011ticket revenue streams, click the link and submit the short form to learn more about the opportunity. After that, you'll be able to watch a brief video that breaks down exactly how the Logic Builder white\u2011label model works and how agencies are using it to sell advanced AI systems without hiring engineers or writing code.\n\nClick the link to learn more and see if this opportunity makes sense for your agency.",
+    "title": "\ud83d\ude80 Launch Your AI Division",
+    "cta_text": "Learn more",
+    "link_url": "http://fb.me/",
+    "display_format": "VIDEO",
+    "is_active": true,
+    "start_date": "2026-03-24T07:00:00Z",
+    "end_date": "2026-03-27T07:00:00Z",
+    "publisher_platform": [
+      "FACEBOOK",
+      "INSTAGRAM"
+    ],
+    "total_active_time": null,
+    "video_count": 1,
+    "videos": [
+      {
+        "source": "top_level",
+        "hd_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNvma5CnNpgNKpOsnKV3rXm-dvID9qtEH66UCOTyC92DV2gn1ptmNsh4UbdGU8E9ebEw_WYe038WGrMsGUb-9G01BzFH4Ig9hwtb04098t5iQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=lRQs5r5q4R4Q7kNvwFDKF6r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODgzNjUzNzg3MzA2NzYsImFzc2V0X2FnZV9kYXlzIjoxNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjQ0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=53d14cc88892f820&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84RTQwM0Y2NUQxMzFBMzEyMjJCQ0E2MDYyNEZCMzk4Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNEUxQkUxNERBREFGNDdERkIzMjk4NDM0REU1MTg3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACbo6qnBjJqIBxUCKAJDMywXQEYmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_AfzIqY0KEEDjKNwHRLh0FwwUQ3NUY4AoS_O59ni-32q1KA&oe=69D13B4C",
+        "sd_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQMHE36Z2bQka29v3dWQspuUri9m-oF0aNv7DLWcAIuvKJSNNZLL1n4R99jtZfT1A741geBj1QEEBpiBGMUKc8dDllI9P8QhoAVBf8VO8A.mp4?_nc_cat=104&_nc_sid=8bf8fe&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=EUa1sRiS5IMQ7kNvwF00_Kf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTk4ODM2NTM3ODczMDY3NiwiYXNzZXRfYWdlX2RheXMiOjE0LCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&_nc_zt=28&oh=00_Afzxw8bsOAtQ_Wp5nRHzm9Y6sQz9H-j1iKo-AjdqNXpDyQ&oe=69D14B4E",
+        "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/656197097_918475754144048_5205002428556291880_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TFmfW0HrKiIQ7kNvwHkPJr-&_nc_oc=AdqoQ3uFRKeSaFciHkeEo_v1kT6857AFIBLG07hqt7UmXAwPzEXydielt-oztnDttzo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=uI7k5uTnhNIVL4szCho2kA&_nc_ss=7a30f&oh=00_Afx2SKTaOzxWq3DEzXPweyIG8FyKccmvd3bg-XRpYl6ljw&oe=69D164D0",
+        "has_hd": true
+      }
+    ]
+  }
+]
